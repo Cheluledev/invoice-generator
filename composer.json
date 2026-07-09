@@ -1,0 +1,13 @@
+{
+    "name": "yourname/invoice-generator",
+    "description": "A simple, self-contained PHP invoice generator (MySQL + PDO, session auth, print-to-PDF).",
+    "type": "project",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
