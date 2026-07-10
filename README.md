@@ -19,8 +19,3 @@ php -S localhost:8000 -t public
 ```
 
 Then visit `http://localhost:8000`.
-
-## Learn how it's built
-
-See [`docs/LEARNING_GUIDE.md`](docs/LEARNING_GUIDE.md) for a full walkthrough
-of the routing, autoloading, database, auth, and view layers.
