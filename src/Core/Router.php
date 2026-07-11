@@ -26,7 +26,7 @@ class Router
         ];
     }
 
-    public function dispath(string $method, string $requestUri):void 
+    public function dispatch(string $method, string $requestUri):void 
     {
 
         $path = (string) parse_url($requestUri, PHP_URL_PATH);

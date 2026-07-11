@@ -10,7 +10,7 @@ class Database
 {
     private static ?PDO $connection = null;
 
-    private static function getConnection(): PDO
+    public static function getConnection(): PDO
     {
         if(self::$connection===null){
             $config = require __DIR__ . '/../../config/config.php';

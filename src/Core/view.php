@@ -6,7 +6,7 @@ namespace App\core;
 
 class view
 {
-    public function render(string $view, array $data[], bool $withLayout=true):void{
+    public static function render(string $view, array $data =[], bool $withLayout=true):void{
         extract($data);
         $viewFile = __DIR__ . '/../Views/' .$view . '.php';
         
@@ -16,7 +16,7 @@ class view
     require $viewFile;
 
     if($withLayout){
-        require __DIR__ . '/../Views/partials/header.php';
+        require __DIR__ . '/../Views/partials/footer.php';
     }
     }
 }
